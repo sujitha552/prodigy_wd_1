@@ -1,0 +1,95 @@
+/* Reset / basic setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.section {
+  min-height: 100vh;
+  padding: 100px 20px;
+  /* background colors alternating for demo */
+}
+
+.section:nth-child(odd) {
+  background: #f4f4f4;
+}
+
+.section:nth-child(even) {
+  background: #ddd;
+}
+
+/* Navbar styles */
+header#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  /* initial background (transparent or light) */
+  background-color: rgba(255, 255, 255, 0.9);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1000;
+}
+
+header#navbar.scrolled {
+  /* style when scrolled */
+  background-color: #333;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+header#navbar.scrolled .logo {
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1rem;
+  padding: 8px 12px;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  border-radius: 4px;
+}
+
+.nav-links a:hover {
+  /* hover effect */
+  background-color: #555;
+  color: #fff;
+}
+
+header#navbar.scrolled .nav-links a {
+  color: #ddd;
+}
+
+header#navbar.scrolled .nav-links a:hover {
+  background-color: #fff;
+  color: #333;
+}
